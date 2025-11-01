@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-reboot.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <title>BOOKISH</title>
+    <meta name="title" content="BOOKISH" />
+    <meta name="description" content="Rede social para leitores, para que os mesmos possam avaliar, recomendar e conversar com outros leitores sobre livros, quadrinhos, mangás, gêneros e autores." />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://grazielli-07.github.io/TrabalhoDesIntGrid/trabdesint2/img/CartaoGatinho.png"/>
+    <meta property="og:title" content="BOOKISH" />
+    <meta property="og:description" content="Rede social para leitores, para que os mesmos possam avaliar, recomendar e conversar com outros leitores sobre livros, quadrinhos, mangás, gêneros e autores." />
+    <meta property="og:image" content="https://grazielli-07.github.io/TrabalhoDesIntGrid/trabdesint2/img/CartaoGatinho.png" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://grazielli-07.github.io/TrabalhoDesIntGrid/trabdesint2/img/CartaoGatinho.png" />
+    <meta property="twitter:title" content="BOOKISH" />
+    <meta property="twitter:description" content="Rede social para leitores, para que os mesmos possam avaliar, recomendar e conversar com outros leitores sobre livros, quadrinhos, mangás, gêneros e autores." />
+    <meta property="twitter:image" content="https://grazielli-07.github.io/TrabalhoDesIntGrid/trabdesint2/img/CartaoGatinho.png" />
+</head>
+
+<body>
+  <header id="topo">
+    <h1>BOOKISH</h1>
+    <input type="text" placeholder="Busque por livros, autores, gêneros...">
+  </header>
+
+  <nav>
+    <a href="#destaque">Página Principal</a>
+    <a href="#lancamentos">Lançamentos</a>
+    <a href="#contato">Contato</a>
+    <a href="#perfil">Perfil</a>
+    <a href="#galeria">Biblioteca</a>
+  </nav>
+
+  <main>
+    <section id="destaque" class="full-height">
+      <h2>Bem-vindo ao Bookish!</h2>
+      <picture>
+        <source media="(min-width: 1024px)" srcset="img/ImagemGrande.webp" width="1200" height="600">
+        <source media="(min-width: 600px)" srcset="img/ImagemMedia.webp" width="800" height="400">
+        <img src="img/ImagemPequena.webp" alt="Livro destaque" class="img-destaque" width="400" height="200" loading="lazy">
+      </picture>
+      <p>Venha descobrir um novo mundo através da leitura e imaginação. No Bookish você pode encontrar novidades, pessoas e futuras leituras.</p>
+
+      <div class="extras">
+        <h2>Livros de Destaque</h2>
+        <img src="img/Rei.webp" alt="Livro 1">
+        <img src="img/Crepusculo.jpg" alt="Livro 2">
+        <img src="img/Coração.webp" alt="Livro 3">
+      </div>
+
+      <a href="#topo" class="voltar">Voltar para o topo</a>
+    </section>
+
+    <section id="lancamentos" class="full-height">
+      <h2>Lançamentos</h2>
+      <div class="lancamentos-container">
+        <div class="card">
+          <img src="img/HipAmor.jpeg" alt="Lançamento 1">
+          <p>Livro para aqueles que amam um romance na universidade.</p>
+        </div>
+        <div class="card">
+          <img src="img/Anne.webp" alt="Lançamento 2">
+          <p>Livro para quem ama uma aventura.</p>
+        </div>
+        <div class="card">
+          <img src="img/Vermelho.jpg" alt="Lançamento 3">
+          <p>Livro de romance que pode te surpreender.</p>
+        </div>
+        <div class="card">
+          <img src="img/Amanhecer.jpg" alt="Lançamento 4">
+          <p>Uma aventura de tirar o fôlego.</p>
+        </div>
+        <div class="card">
+          <img src="img/Quebrando.jpg" alt="Lançamento 5">
+          <p>Uma junção de romance, esporte e universidade que os jovens amam.</p>
+        </div>
+        <div class="card">
+          <img src="img/Delilah.webp" alt="Lançamento 6">
+          <p>Mulheres fortes e independentes no comando.</p>
+        </div>
+      </div>
+      <a href="#topo" class="voltar">Voltar para o topo</a>
+    </section>
+
+    <section id="galeria" class="full-height">
+      <h2>Minha Biblioteca - Livros Lidos</h2>
+      <div class="galeria-grid-container">
+        <div class="livro-lido lido-1"><img src="img/LIVRO1.webp" alt="Lido 1"></div>
+        <div class="livro-lido lido-2"><img src="img/LIVRO2.webp" alt="Lido 2"></div>
+        <div class="livro-lido lido-3"><img src="img/LIVRO3.webp" alt="Lido 3"></div>
+        <div class="livro-lido lido-4"><img src="img/LIVRO4.webp" alt="Lido 4"></div>
+        <div class="livro-lido lido-5"><img src="img/LIVRO5.webp" alt="Lido 5"></div>
+        <div class="livro-lido lido-6"><img src="img/LIVRO6.webp" alt="Lido 6"></div>
+      </div>
+      <a href="#topo" class="voltar">Voltar para o topo</a>
+    </section>
+
+    <section id="contato" class="full-height">
+      <h2>Fale com nossa equipe - Cadastro</h2>
+      <div class="contato-grid-container">
+        <form class="contato-form-grid">
+          <fieldset>
+            <legend>Insira seus dados</legend>
+
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="datanasci">Data de Nascimento:</label>
+            <input type="date" id="datanasci" name="datanasci">
+
+            <label for="genero">Seu gênero favorito:</label>
+            <select id="genero" name="genero">
+              <option value="romance">Romance</option>
+              <option value="ficcao">Ficção Científica</option>
+              <option value="fantasia">Fantasia</option>
+              <option value="terror">Terror</option>
+              <option value="outro">Outro</option>
+            </select>
+
+            <label for="comduv">Comentário/Dúvida:</label>
+            <textarea id="comduv" name="comduv" rows="4"></textarea>
+          </fieldset>
+
+          <button type="submit" class="submit-button">Enviar Cadastro</button>
+        </form>
+
+        <figure class="contato-figure">
+          <img src="img/Conexao.png" alt="Pessoas lendo livros" class="figure-img-grid">
+          <figcaption>Conectando leitores de todo o mundo.</figcaption>
+        </figure>
+      </div>
+      <a href="#topo" class="voltar">Voltar para o topo</a>
+    </section>
+  </main>
+
+  <footer id="rodape">
+    <p>© 2025 - Bookish | Conectando leitores através do mundo.</p>
+  </footer>
+</body>
+</html>
